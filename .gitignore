@@ -1,0 +1,19 @@
+# Launcher (Node/Electron)
+launcher/node_modules/
+launcher/dist/
+launcher/.env
+
+# Mod (Gradle/Java)
+mod/build/
+mod/.gradle/
+mod/run/
+mod/out/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
